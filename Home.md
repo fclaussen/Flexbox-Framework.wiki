@@ -128,3 +128,4 @@ Flexbox allows us to define the order of our elements regardless of the order th
 	<div class="small-2 small-order-2">6</div>
 </div>
 ```
+**OUTPUT:** http://fclaussen.github.io/Flexbox-Framework/#reordering
