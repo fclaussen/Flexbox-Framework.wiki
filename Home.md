@@ -74,7 +74,7 @@ Medium sized screens will inherit styles from small, unless you specify a differ
 **OUTPUT:** http://fclaussen.github.io/Flexbox-Framework/#medium-grids
 
 # Offsets
-Move blocks up to 11 columns to the right by using classes like .large-offset-1 and .small-offset-3.
+Move blocks up to 11 columns to the right by using classes like **.large-offset-1** and **.small-offset-3**.
 
 ```html
 <div class="row">
@@ -97,7 +97,7 @@ Move blocks up to 11 columns to the right by using classes like .large-offset-1 
 **OUTPUT:** http://fclaussen.github.io/Flexbox-Framework/#offsets
 
 # Incomplete Rows
-Flexbox framework will **not** float the last element to the right. If you want the last element to be aligned to the right you should offset the necessary amount to achieve that.
+Flexbox framework will **NOT** float the last element to the right. If you want the last element to be aligned to the right you should offset the necessary amount to achieve that.
 
 ```html
 <div class="row display-end">
