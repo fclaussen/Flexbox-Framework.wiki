@@ -1,5 +1,3 @@
-# Settings
-
 The settings file have different variables with their default value to be used and customized. Uncomment a variable you want to use and change it's value.
 
 ## Variables
